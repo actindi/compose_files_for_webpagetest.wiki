@@ -2,6 +2,13 @@
 
 ドキュメントはこちら => [RESTful APIs \- WebPagetest Documentation](https://sites.google.com/a/webpagetest.org/docs/advanced-features/webpagetest-restful-apis#TOC-Check-test-status)
 
+## APIキーの取得
+APIを利用するには APIキーを取得する必要がある。
+
+[WebPagetest \- Get API Key](https://www.webpagetest.org/getkey.php) で所定の情報を入力する。
+必須は*メールアドレス*と*ロボットチェック*と*規約への同意*のみ。
+サブミットするとメールが送信されてきて、それに記載されたリンクを叩くとAPIキーが送信されてくる。
+
 ## テストの実行
 詳しくはドキュメントを参照のこと。
 
