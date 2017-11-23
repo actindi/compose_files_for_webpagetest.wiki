@@ -18,9 +18,10 @@ APIを利用するには APIキーを取得する必要がある。
 - lighthouse=1 ：Lighthouseでも計測する
 - location=ec2-ap-northeast-1:Chrome.LTE ：東京リージョンでChrome、LTEの回線速度で計測
 - f=json ：レスポンスはJSON形式
+- video=1 ：video をキャプチャ
 
 ```
-https://www.webpagetest.org/runtest.php?k=<APIキー>&url=<テスト対象URL>&runs=3&mobile=1&mobileDevice=iPhone6&lighthouse=1&location=ec2-ap-northeast-1:Chrome.LTE&f=json
+https://www.webpagetest.org/runtest.php?k=<APIキー>&url=<テスト対象URL>&runs=3&mobile=1&mobileDevice=iPhone6&lighthouse=1&location=ec2-ap-northeast-1:Chrome.LTE&f=json&video=1
 ```
 
 locationに指定できる値は [Location information](https://sites.google.com/a/webpagetest.org/docs/advanced-features/webpagetest-restful-apis#TOC-Location-information)API で取得できる
