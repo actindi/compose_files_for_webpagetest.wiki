@@ -3,7 +3,8 @@
 ドキュメントはこちら => [RESTful APIs \- WebPagetest Documentation](https://sites.google.com/a/webpagetest.org/docs/advanced-features/webpagetest-restful-apis#TOC-Check-test-status)
 
 ## APIキーの取得
-APIを利用するには APIキーを取得する必要がある。
+
+パブリックサーバのAPIを利用するには APIキーを取得する必要がある。プライベートサーバでは不要。
 
 [WebPagetest \- Get API Key](https://www.webpagetest.org/getkey.php) で所定の情報を入力する。
 必須は*メールアドレス*と*ロボットチェック*と*規約への同意*のみ。
