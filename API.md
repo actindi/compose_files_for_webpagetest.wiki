@@ -1,6 +1,6 @@
 [WebPagetest \- Website Performance and Optimization Test](https://www.webpagetest.org/) はAPIからも計測を実行することができる。
 
-ドキュメントはこちら => [RESTful APIs \- WebPagetest Documentation](https://sites.google.com/a/webpagetest.org/docs/advanced-features/webpagetest-restful-apis#TOC-Check-test-status)
+ドキュメントはこちら => [WebPageTest API Reference \| WebPageTest Documentation](https://docs.webpagetest.org/api/reference/)
 
 ## APIキーの取得
 
